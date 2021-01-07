@@ -2,22 +2,22 @@
 
 ## Aims:
 I follow these approaches by developing this template:
-•	Fast in developing and fast in real environment
-•	Testable with automation tests
-•	Secure RESTful APIs
-•	Scalable
+* Fast in developing and fast in real environment
+* Testable with automation tests
+* Secure RESTful APIs
+* Scalable
 
 ## Tech slacks:
 I using Microsoft slacks for developing this template and Postman for running APIs:
-•	C#
-•	Dot Net Core 3.1
-•	Asp.NET Core MVC REST
-•	EF Core
-•	Dapper
-•	JWT
-•	NUnit
-•	MS-SQL Server
-•	Postman
+* C#
+* Dot Net Core 3.1
+* Asp.NET Core MVC REST
+* EF Core
+* Dapper
+* JWT
+* NUnit
+* MS-SQL Server
+* Postman
 
 ## Free:
 This template is completely open-source and everyone can branch, download, redeploy, using for learning or enterprise purpose.
@@ -36,14 +36,14 @@ Each end-points must send their jwt in header for authorization. Before doing an
 
 ## Tiers:
 I used new project approach for each tier:
-•	FTSS.API
-o	Is the upper tier of solution which contains RESTful API interface
-•	FTSS.Models
-o	Models the database objects
-•	FTSS.DP.EF
-o	Implement access to database functions using Entity Framework ORM
-•	FTSS.DP.Dapper
-o	Implement access to database functions using Dapper ORM
-•	FTSS.Logic
-o	All common function such as Error Log, Messages and Convert types Implement by this tier
+FTSS.API
+Is the upper tier of solution which contains RESTful API interface
+
+* **FTSS.Models:** _Models the database objects_
+
+* **FTSS.DP.EF:** _Implement access to database functions using Entity Framework ORM_
+
+* **FTSS.DP.Dapper:** _Implement access to database functions using Dapper ORM_
+
+* **FTSS.Logic:** _All common function such as Error Log, Messages and Convert types Implement by this tier_
 
